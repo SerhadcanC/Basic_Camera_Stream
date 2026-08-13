@@ -1,0 +1,11 @@
+*.user
+*.user.*
+*.pro.user*
+
+build/
+
+*.db
+
+.qtcreator/
+
+.qmake.stash
